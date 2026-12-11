@@ -17,7 +17,7 @@ import pyttsx3
 # 1. LOAD MODEL
 # ============================================================
 
-MODEL_PATH = os.path.join(os.path.dirname(__file__), "Backend\\TSR.keras")
+MODEL_PATH = os.path.join(os.path.dirname(__file__), "TSR.keras")
 
 
 @st.cache_resource
