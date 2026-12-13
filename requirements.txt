@@ -1,5 +1,5 @@
 streamlit==1.41.1
-streamlit-webrtc==0.47.9
+streamlit-webrtc==0.48.1
 tensorflow==2.16.1
 keras==3.3.3
 numpy==1.26.4
